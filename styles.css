@@ -98,3 +98,13 @@ h2 { margin-bottom: 1.2rem; font-size: clamp(2rem, 4.3vw, 3.5rem); font-weight: 
   .role { break-inside: avoid; border-color: #ddd; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+
+/* Private project previews: intentionally non-interactive until publication. */
+.upcoming-work { margin-top: 3rem; padding-top: 2.2rem; border-top: 1px solid #293640; }
+.upcoming-heading { max-width: 48rem; margin-bottom: 1.6rem; }
+.upcoming-heading h3 { margin-bottom: .6rem; font-size: 1.45rem; letter-spacing: -.025em; }
+.upcoming-heading .section-intro { margin-bottom: 0; }
+.coming-soon { opacity: .58; background: #131c23; border-color: #293640; }
+.coming-soon h3 { color: #b2bdc5; }
+.project-subtitle { display: block; margin-top: .2rem; color: #8796a0; font-size: .78rem; font-weight: 500; letter-spacing: 0; }
+.coming-soon-label { display: inline-block; margin-top: auto; padding-top: .9rem; color: #aab7c0; font-size: .72rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
