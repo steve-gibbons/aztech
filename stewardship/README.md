@@ -5,7 +5,7 @@
 This directory holds the proposed common stewardship and licensing architecture for AZTech-associated work. Its purpose is to preserve intellectual property during the founder-led period, provide no-cost access to eligible individuals and community users, establish fair institutional licensing, and prepare for eventual stewardship by a properly constituted trust or successor body.
 
 ## Documents
-- [Interim Intellectual Property Stewardship and Licensing Policy](INTERIM-STEWARDHIP-POLICY.md)
+- [Interim Intellectual Property Stewardship and Licensing Policy](INTERIM-INTELLECTUAL-PROPERTY-POLICY.md)
 - [Licensing Architecture and Open Decisions](LICENSING-ARCHITECTURE.md)
 - [LORE project-specific exception](LORE-ALIGNMENT.md)
 
