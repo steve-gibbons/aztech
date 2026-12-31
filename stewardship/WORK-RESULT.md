@@ -119,3 +119,10 @@ No further repository change is justified without new evidence or an explicit de
 - No root licence, README licence statement, article text, or third-party asset was changed.
 - No operative licence was issued, no policy was adopted, and no rights were transferred.
 - This work is not legal advice and does not determine ownership or the legal scope of any grant.
+
+
+## Owner's temporal boundary decision — 2026-12-30
+
+The owner set the intended legacy MIT distribution window to run from the applicable repository/work creation date through 2027-12-30 inclusive, ending at **2027-12-31 00:00:00 UTC (midnight Zulu)**. This is recorded in the file-level audit and licensing architecture.
+
+The decision is interpreted as a cutoff for the owner's future MIT-labelled distribution, not expiry of MIT rights already granted to recipients. The current root MIT licence and README were not changed. Exact creation-date anchor, work/version scope, and handling of ongoing public access, forks, clones, caches, mirrors, and later commits remain implementation details for legal review. No replacement licence has been issued.
