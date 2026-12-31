@@ -37,3 +37,17 @@
 
 ## Next step
 Review the rendered portfolio on mobile and desktop when the GitHub Pages deployment is available.
+
+## Follow-up readiness review (2026-12-30)
+
+- Repeated the Home Check against the current `main` branch. The repository remains public, `main` remains the default branch, and no root `AGENTS.md` is present.
+- Re-read the portfolio work brief, this result, README, landing page, résumé page, and stylesheet before making changes.
+- Confirmed that all five outbound project destinations currently resolve to public repositories: ASTRA, TMC-Drive, LORE public draft, AI Perspectives public edition, and Kitsune public review.
+- Found and corrected one malformed HTML structure in `index.html`: an extra closing `div` after the private-project preview section. The corrected source now has matching counts for `div`, `section`, and anchor opening/closing tags.
+- No résumé, project descriptions, licensing files, or private-project publication states were changed.
+
+### Follow-up checks and limitations
+
+- GitHub source was re-fetched after the correction; the corrected blob SHA is recorded by the commit history.
+- Live GitHub Pages rendering, deployment status, mobile-browser layout, keyboard traversal, and screen-reader behavior remain unverified. The GitHub repository connector did not provide access to the external Pages site, so no claim is made that the live site was tested.
+- Tag-count parity is a narrow source sanity check, not a full HTML conformance or accessibility audit.
