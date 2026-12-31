@@ -51,3 +51,15 @@ Review the rendered portfolio on mobile and desktop when the GitHub Pages deploy
 - GitHub source was re-fetched after the correction; the corrected blob SHA is recorded by the commit history.
 - Live GitHub Pages rendering, deployment status, mobile-browser layout, keyboard traversal, and screen-reader behavior remain unverified. The GitHub repository connector did not provide access to the external Pages site, so no claim is made that the live site was tested.
 - Tag-count parity is a narrow source sanity check, not a full HTML conformance or accessibility audit.
+
+## Accessibility/source review follow-up (2026-12-30)
+
+- Reviewed responsive navigation, semantic landmarks, heading hierarchy, skip link, visible focus styling, reduced-motion handling, print styling, and mobile breakpoints in the current HTML/CSS source.
+- Found that `.coming-soon` applied `opacity: .58` to the entire private-project card, reducing contrast for all its text. Removed the whole-card opacity and strengthened the card border while retaining the muted, non-interactive presentation. This preserves legibility without making private work appear clickable or published.
+- Commit: `d6cf14859aea2ca046b8f3f3eac7b4f43b4e1e2cd73a59443f543765a1e27eb5`.
+
+### Validation limits
+
+- Attempts to open the live Pages home page and résumé page were unsuccessful; the external Pages host was inaccessible through the available web and GitHub retrieval interfaces. Therefore deployment status and live rendering remain unverified.
+- No interactive browser/device session, HTML validator, automated accessibility scanner, keyboard-only test, or screen-reader test was available in this pass. Source inspection is not a substitute for WCAG conformance testing.
+- The source includes semantic landmarks, a skip link, responsive layout rules, focus-visible outlines, and reduced-motion handling; these are source observations, not proof of full accessibility.
