@@ -3,7 +3,7 @@
 **Repository:** `steve-gibbons/aztech`  
 **Branch:** `main`  
 **Audited tree:** `257e24dae807952f3a9f74651f26f027bbda3bb9edf32c490dc6ba118e91ae71`  
-**Audit status:** Read-only evidence review; not a legal opinion or definitive licence-scope determination.
+**Audit status:** Read-only evidence review; not a legal opinion or definitive licence-scope determination. The audited 17-file tree predates this audit report; the report itself is the eighteenth tracked file in the current tree.
 
 ## 1. Executive finding
 
