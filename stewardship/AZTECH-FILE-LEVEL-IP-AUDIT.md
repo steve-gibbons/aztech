@@ -171,3 +171,30 @@ These are owner-provided facts recorded from the author's statement; no underlyi
 3. Confirm the historical DBA jurisdiction and exact trade-name styling if the owner wants the copyright notice or future licence notices to name AZTech.
 4. Continue to preserve the existing root MIT licence and README representation pending legal review. Do not infer that the publisher's limited website-publication permission authorized a later MIT grant of the article.
 5. Keep the article, the author's later retrospective, the normalized transcription, and the scan as distinct rights/provenance entries.
+
+
+## 10. Bounded audit closeout (2026-12-30)
+
+**Disposition: Closed as an evidence and risk inventory; legal/licensing implementation deferred.**
+
+The owner-provided clarification resolves the practical identity question for this work: AZTech was operated as a sole proprietorship/DBA, not a separate incorporated entity. The audit therefore treats AZTech as the author's historical trade name, subject to the stated evidentiary limitation that no DBA registration record was inspected.
+
+The author's recollection that the publisher granted website-publication rights is recorded as evidence of permission for that stated purpose. The exact grant and any wider rights remain unverified. This audit does not need to remain open to preserve that uncertainty.
+
+The following are now closed for this bounded task:
+- Repository and current-file evidence inventory.
+- Identification of the root MIT licence and README representation as constraints that must be preserved.
+- Initial survey of the 19 repositories and identification of explicit licences and project-specific publication boundaries.
+- Identification of the 1995 article's available source evidence and the distinction between website-publication permission and broader sublicensing authority.
+- Recording of the owner's AZTech sole-proprietorship/DBA clarification.
+- Preservation of LORE's independent licensing decision and governance gate.
+
+The following are explicitly **parked, not silently resolved**:
+- Legal interpretation of the existing AZTech MIT grant and its scope over later-added files.
+- Whether the article's publisher permission or any other agreement permits broader redistribution or relicensing.
+- Exact historical DBA registration details and the preferred legal form of future copyright notices.
+- Final eligibility rules, derivative/redistribution rights, contributor permissions, institutional fee/waiver authority, governing law, and liability terms.
+- Formation and succession arrangements for any future stewardship body.
+- File-level rights audits of the other repositories and third-party materials.
+
+No additional evidence is available in this work session that would responsibly resolve those parked items. Do not block unrelated project work on them. Reopen this audit only if new documentary evidence appears, a legal review is commissioned, or the owner decides to adopt an operative licensing instrument.
