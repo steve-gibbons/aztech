@@ -1,0 +1,106 @@
+# AZTech File-Level IP and Licence Scope Audit
+
+**Repository:** `steve-gibbons/aztech`  
+**Branch:** `main`  
+**Audited tree:** `257e24dae807952f3a9f74651f26f027bbda3bb9edf32c490dc6ba118e91ae71`  
+**Audit status:** Read-only evidence review; not a legal opinion or definitive licence-scope determination.
+
+## 1. Executive finding
+
+The repository is public and currently has a root MIT licence. The root README expressly says the repository is MIT-licensed. The README's MIT statement was present in the repository's initialization commit (`934cc5b9b2423b24e0613a0c5fbf1124fb07e60a2a9b8e565afd9baa01ea23bc`); the root `LICENSE` was added in a subsequent commit (`9045a1ef467df24cb68c6087e9e141cfd83105b20d94f53cd6ee7291a4c63de7`). The current README continues to point to that licence.
+
+The safest operational assumption is therefore that the repository has been presented to the public as MIT-licensed, and that any file intended to be excluded needs clear, contemporaneous, rights-supported evidence. This audit does not conclude that every individual file is legally covered by MIT: the licence's defined term is “Software and associated documentation files,” and the repository's exact intended scope, rights ownership, and third-party exceptions require legal interpretation.
+
+**Do not replace, narrow, or remove the root MIT licence as a way to implement the proposed AZTech entity-restricted model.** Preserve existing grants. Any new arrangement must be prospective, explicit about its covered works and versions, and supported by the rights holder(s).
+
+## 2. Repository baseline and evidence
+
+- GitHub repository metadata: public; default branch `main`; not archived.
+- Recursive tree query was not truncated. It lists 12 tracked files and no binary assets.
+- No `AGENTS.md` is present in the audited tree.
+- Root `README.md` states: “MIT. See [LICENSE](LICENSE).”
+- Root `LICENSE` is the standard MIT text with the notice `Copyright (c) 2026 AZTech`.
+- The MIT licence was added as a standalone commit on 2026-12-29. The earlier initialization commit already contained the README's MIT statement.
+- No dependency manifest, package lock, vendored dependency directory, image, font, PDF, or other binary asset is present in the audited tree.
+- This pass did not inspect GitHub Pages deployment configuration, external hosting copies, historical branches, forks, or every commit's full file history.
+
+## 3. File-by-file inventory
+
+| Path | Observed role/content | Licence and rights assessment | Audit disposition |
+|---|---|---|---|
+| `LICENSE` | Root MIT text; copyright notice names AZTech | Express grant for “Software and associated documentation files”; the notice does not independently prove AZTech is the legal owner of every work. | **Existing grant — preserve.** Ownership/authority behind the notice needs confirmation. |
+| `README.md` | Repository description and explicit MIT declaration | Its initial version included the MIT statement before the standalone licence file was added. It reinforces repository-level MIT presentation. | **High-confidence repository-level evidence.** |
+| `index.html` | Public portfolio page; professional profile, project descriptions, links, interests, and historical publication card | Added before the standalone MIT file; README already described the repository as MIT. Contains original prose and links to third-party sites/repositories. Linked destinations are not thereby relicensed. | **Likely within repository MIT presentation;** review third-party names/marks and accuracy separately. |
+| `styles.css` | Original site styling and responsive/print rules | Added before the standalone MIT file; no external assets or imports observed. | **Likely within repository MIT presentation.** |
+| `resume.html` | Public web résumé and professional history | Added before the standalone MIT file; includes original résumé prose and factual claims. Underlying career facts are not owned as such, but the authored selection/wording may be protected. | **Likely within repository MIT presentation;** verify source and accuracy independently. |
+| `WORK-BRIEF-PORTFOLIO.md` | Portfolio scope, content safeguards, and participation declaration | Added after the root MIT file; repository README continues to identify the whole repository as MIT. No separate rights notice. | **Potentially within repository MIT presentation;** no separate exclusion is evidenced. |
+| `WORK-RESULT-PORTFOLIO.md` | Portfolio implementation result, publication safeguards, checks, and limitations | Added after the root MIT file; no separate rights notice. | **Potentially within repository MIT presentation;** no separate exclusion is evidenced. |
+| `publications/security-policy-and-procedure-1995.md` | Normalized text edition of the 1995 article, with archival note and later author retrospective | Added after the root MIT file. The file is presented as an article by Steve Gibbons, published in *Digital Systems Journal* in Nov/Dec 1995, pp. 8–10. The publisher's cessation does not establish that copyright reverted or was never assigned. The original publication agreement, copyright notice, and any assignment/licence are not in this repository. | **Rights chain unresolved; high priority.** Do not assume either that AZTech owns all rights or that the article is excluded from the repository's MIT representation. |
+| `WORK-BRIEF-1995-ARTICLE.md` | Records source scan, redaction, publication metadata, and archival scope | Added after the root MIT file. It describes a supplied scan as the source; the scan itself is not in the current tree. | **Potentially within repository MIT presentation.** Source-scan rights and provenance are not documented here. |
+| `WORK-RESULT-1995-ARTICLE.md` | Records transcription, redaction, publication card, checks, and limitations | Added after the root MIT file. It says the original scan and redacted PDF were not committed. | **Potentially within repository MIT presentation.** The result record is not evidence of ownership of the underlying article or scan. |
+| `stewardship/README.md` | Index and status notice for proposed stewardship materials | Added after the root MIT file. Explicitly says the documents are proposals and not operative instruments, and acknowledges the existing MIT grant. | **Proposal, not licence.** Current repository presentation may still expose it to the root MIT scope; no separate licence notice. |
+| `stewardship/INTERIM-INTELLECTUAL-PROPERTY-POLICY.md` | Proposed ownership, access, institutional licensing, contribution, and governance policy | Added after the root MIT file. Explicitly not adopted and not an operative licence. It cannot itself alter rights in other files. | **Proposal, not operative policy.** Root MIT scope remains a question. |
+| `stewardship/LICENSING-ARCHITECTURE.md` | Proposed licence family and unresolved design decisions | Added after the root MIT file. Explicitly not an accepted decision or legal instrument. | **Proposal, not operative licence.** Root MIT scope remains a question. |
+| `stewardship/LORE-ALIGNMENT.md` | Records boundary preserving LORE's independent licensing decisions | Added after the root MIT file. It is an AZTech explanatory record, not a LORE licence grant. | **Proposal/boundary record.** It does not change LORE rights or decisions. |
+| `stewardship/WORK-BRIEF.md` | Scope and boundaries for the stewardship drafting task | Added after the root MIT file. | **Project record;** no separate rights notice. |
+| `stewardship/WORK-RESULT.md` | Records proposal deliverables, checks, and limitations | Added after the root MIT file. | **Project record;** no separate rights notice. |
+| `stewardship/REPOSITORY-IP-LICENCE-INVENTORY.md` | Initial survey of 19 repositories and licensing risks | Added after the root MIT file. It includes factual repository descriptions and original analysis. | **Project record;** no separate rights notice. |
+
+**Tree-count correction:** the current tree contains 16 file paths, not 12. The 12-file count in the baseline bullet above is superseded by the complete table: 4 root files, 3 publication/work-record files, and 7 stewardship files. No binary assets were listed.
+
+## 4. Key scope issues
+
+### 4.1 Repository-wide representation
+
+The README's MIT declaration predates the standalone licence file and the later additions. It is not safe to infer that only files existing on the date the LICENSE file was added are covered. Conversely, the MIT text does not automatically grant rights in third-party material or works the licensor did not own or have authority to license.
+
+The root notice and README together create a strong public representation that the repository is MIT-licensed. The exact legal reach to each later work, including the 1995 article and stewardship documents, is not resolved by this technical audit.
+
+### 4.2 The 1995 article
+
+Evidence in the repository establishes the article's title, author attribution, publication name, issue, and page range as recorded by the current archive. It does not establish the publishing contract, copyright notice printed in the original issue, any rights assignment, or the legal effect of the publisher ceasing operations.
+
+Before assigning a distinct licence to the article, locate and review the original scan (including its copyright line and publisher terms) and any publication correspondence/agreement. The text edition and retrospective are also later editorial contributions; distinguish those from the original article in any future rights schedule.
+
+### 4.3 Copyright notice names AZTech
+
+The MIT notice says “Copyright (c) 2026 AZTech.” The proposed policy identifies Stephen Patrick Gibbons as policy owner and says rights remain with the author or applicable rights holder. The repository does not contain an assignment, entity formation record, or other evidence establishing AZTech as a separate legal rights holder or establishing which person/entity owns each file.
+
+Confirm whether “AZTech” is a trade name/brand used by the author or a separate legal entity, and confirm the rights holder for each work. Do not treat the notice as conclusive evidence of title.
+
+### 4.4 Third-party and linked material
+
+The tracked tree contains no bundled binary assets or dependency manifests. It does contain links to external projects, publications, and services and references third-party brands/organizations. A link does not grant a right to copy the destination content. Any future embedded logo, screenshot, font, photograph, quotation, or other asset needs its own provenance and licence/permission record.
+
+### 4.5 Proposed stewardship documents
+
+The stewardship documents consistently disclaim adoption and operative effect. They are not a licence, copyright assignment, trust instrument, or institutional offer. However, they were added to a repository whose README states MIT. Their inclusion does not, by itself, establish a carve-out from the root repository licence. If the owner intends those policy texts to be separately controlled, that scope needs an explicit, legally reviewed notice and a repository structure/metadata strategy that does not misrepresent existing grants.
+
+## 5. Recommended next steps
+
+1. **Confirm rights holder and meaning of “AZTech”** in the root copyright notice, including whether it is a trade name or legal entity.
+2. **Recover the original 1995 publication scan and publication agreement/terms**, and inspect the copyright line. Record the distinction between original article, normalized transcription, archival note, and retrospective.
+3. **Obtain legal review of the root MIT grant's scope**, including later additions and the effect of the README's initial MIT statement. Do not attempt to withdraw previously granted rights.
+4. **Choose a prospective licensing boundary** for genuinely new works and versions, with explicit file/path/version identifiers, notices, and ownership evidence. Consider a separate repository for future restricted works if that is the clearest way to avoid confusing the public MIT representation.
+5. **Maintain a per-file rights manifest** for future assets, contributions, third-party material, and versions. A root licence should not imply broader rights than the owner actually holds.
+6. **Keep AICUL and the Institutional Use Agreement as draft names only** until eligibility, permissions, sublicensing, derivatives, attribution, employee/contractor activity, waivers, liability, and governing law are settled and instruments are reviewed by counsel.
+7. **Do not change the root LICENSE or README licence statement as part of this audit.**
+
+## 6. Checks and limitations
+
+### Checks performed
+- Re-read live repository metadata and the recursive `main` tree.
+- Confirmed the tree response was not truncated.
+- Fetched the current root README and LICENSE, the article text and its work records, all stewardship documents, portfolio pages, and stylesheet.
+- Inspected the commit that introduced the README's MIT statement and the separate commit that added the root MIT file.
+- Confirmed the current `LICENSE` blob SHA is `bbbd1e2f837cda5d45cefa7b2b1dd40c4afa2ad13334ae7117f2082aaf8e5a02`, and the audited tree SHA is recorded above.
+- No repository file was modified during the inspection phase.
+
+### Not performed
+- No legal opinion, contract review, copyright registration search, ownership investigation, or publisher-rights investigation.
+- No complete historical branch/fork/clone survey.
+- No external asset permission review or link-destination licence review.
+- No binary asset or dependency audit beyond the current tree listing (none were present in the tree).
+- No website rendering, accessibility, or automated test run.
+
+This document is an evidence inventory and risk analysis, not a legal opinion, ownership determination, or operative licence. Unknown rights remain unknown; they are not presumed to belong to AZTech or to the author.
