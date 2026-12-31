@@ -198,3 +198,18 @@ The following are explicitly **parked, not silently resolved**:
 - File-level rights audits of the other repositories and third-party materials.
 
 No additional evidence is available in this work session that would responsibly resolve those parked items. Do not block unrelated project work on them. Reopen this audit only if new documentary evidence appears, a legal review is commissioned, or the owner decides to adopt an operative licensing instrument.
+
+
+## 11. Owner's temporal boundary decision (2026-12-30)
+
+The owner has stated the following intended cutover rule for AZTech material currently presented under the repository's MIT grant:
+
+- The intended MIT distribution window begins on the applicable repository/work creation date.
+- MIT-labelled downloads/distributions made through **2027-12-30 inclusive** are intended to remain under the MIT terms presented at the time of distribution.
+- The intended clean cutover is **2027-12-31 00:00:00 UTC (midnight Zulu)**. Distributions beginning at or after that instant are not intended to be newly offered under the legacy MIT arrangement; they must be governed by a separately identified prospective licence or distribution boundary, if the owner has rights to do so.
+
+**Critical legal distinction:** this is recorded as the owner's distribution/cutover policy decision, not as a finding that MIT permissions granted before the cutoff expire at the cutoff. A recipient who received a valid MIT grant before the cutoff generally retains that grant according to its terms; changing the repository's future distribution policy does not automatically terminate or narrow previously granted permissions. The cutoff therefore controls the owner's future offers/distributions, not the duration of recipients' existing grants.
+
+The exact creation-date anchor and the work/file scope must be identified in any implementation schedule. The repository's existing root LICENSE and README must not be edited to imply that prior MIT grants expire. Before implementation, legal review should confirm the treatment of ongoing public Git access, clones, forks, cached archives, package mirrors, releases, and later commits to existing branches. A new licence can govern only works/versions for which the owner has the necessary rights and can clearly identify the prospective scope.
+
+This decision closes the owner's policy preference for the temporal boundary. It does not itself amend the existing MIT licence or create an operative replacement licence.
