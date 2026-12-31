@@ -5,7 +5,7 @@
 
 ## Delivered
 - Added stewardship/README.md as the umbrella index.
-- Added stewardship/INTERIM-STEWARDHIP-POLICY.md as the proposed parent policy.
+- Added stewardship/INTERIM-INTELLECTUAL-PROPERTY-POLICY.md as the proposed parent policy.
 - Added stewardship/LICENSING-ARCHITECTURE.md for the licence family, scope boundaries, and unresolved decisions.
 - Added stewardship/LORE-ALIGNMENT.md to preserve LORE's existing project-specific licensing direction and governance gate.
 - Added a bounded work brief and this result record.
