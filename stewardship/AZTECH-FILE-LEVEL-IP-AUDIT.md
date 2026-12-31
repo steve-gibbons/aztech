@@ -104,3 +104,45 @@ The stewardship documents consistently disclaim adoption and operative effect. T
 - No website rendering, accessibility, or automated test run.
 
 This document is an evidence inventory and risk analysis, not a legal opinion, ownership determination, or operative licence. Unknown rights remain unknown; they are not presumed to belong to AZTech or to the author.
+
+
+## 7. Additional evidence located after the initial audit
+
+### 7.1 Original issue scan
+
+A three-page scan of the article was located in the current conversation files as `Adobe Scan Jan 6, 2025.pdf` and visually inspected page by page. It is not part of the AZTech repository tree.
+
+The scan confirms:
+- Article title: “Security Policy And Procedure.”
+- Byline: Steve Gibbons.
+- Publication: *Digital Systems Journal*, November/December 1995.
+- Printed pagination: 8–10.
+- The page 10 author biography identifies Steve Gibbons as founder and president of AZTech Software, Consultants, and Services, Phoenix, and includes historical AZTech contact details.
+- No copyright notice or article-specific rights statement was visible on the three scanned article pages.
+
+The absence of a notice on these pages is not proof that no copyright existed, that no contributor agreement applied, or that no rights were assigned or licensed. The scan does not include a cover, masthead, contributor guidelines, subscription terms, or the publisher's contract. It should be preserved as source evidence but not automatically committed or redistributed as a facsimile without deciding its reproduction rights and redacting obsolete contact details where appropriate.
+
+### 7.2 Publisher and serial-publication records
+
+Publicly indexed records add useful context but do not resolve the article's rights chain:
+
+- A public dataset record for *Digital Systems Journal* volume 17, issue 6 (November/December 1995) identifies Cardinal Business Media, Inc. as author/claimant for the serial registration and lists the issue's publication date as 1995-12-01 and registration date as 1995-12-11. See https://www.uspto.report/copyright/registration/CSN0100674951.
+- A separate public dataset record describes the serial as beginning in 1992 and identifies Cardinal Business Media, Inc. as publisher/claimant. See https://www.uspto.report/copyright/uncategorized/CSN0100674.
+- A trademark-history aggregation reports Professional Press, Inc. as the original applicant for the *Digital Systems Journal* mark and Cardinal Business Media, Inc. as a later owner before publication. The mark was later cancelled in 2001. This is a trademark-history lead, not evidence of the transfer of article copyrights. See https://furm.com/trademarks/digital-systems-journal-74290405.
+- A 1995 industry directory/search result describes the journal as a Computer Economics title, but this secondary bibliographic entry does not establish copyright ownership or a corporate succession chain. See https://assets.cengage.com/gale/tlist/sb5101.pdf#page=72.
+
+These records indicate that Cardinal Business Media was associated with the serial and its registration in the relevant period. They do **not** establish that Cardinal owned the copyright in Steve Gibbons's individual article, that it acquired the article's copyright from Professional Press, or that any rights reverted when the publisher ceased operations. The Copyright Office dataset mirrors expressly disclaim being a substitute for official records and should not be used alone for legal conclusions.
+
+### 7.3 AZTech historical identity
+
+The scanned author biography itself identifies AZTech Software, Consultants, and Services as the author's business. An independently indexed 1995 anonymous FTP site list also describes AZTech Software Consultants and Services in Tucson and identifies Steve Gibbons as the administrator/contact. See https://groups.google.com/g/comp.archives.admin/c/QlsbF2m6uNY.
+
+This supports treating “AZTech” as a historical business/trade identity used by the author, but does not establish its current legal form, current ownership, registration status, or whether any separate entity owns the 2026 repository contents. The root MIT copyright notice still requires clarification.
+
+## 8. Revised next steps
+
+1. Locate any surviving contributor agreement, assignment, permission request, email, invoice, or correspondence with *Digital Systems Journal*, Professional Press, or Cardinal Business Media. Search personal archives and backups if available.
+2. If no agreement survives, ask a copyright attorney to assess the default statutory position and the evidence from the actual issue, including the publisher's serial registration. Do not infer rights reversion from publisher closure.
+3. Determine the legal status of the historical AZTech business and whether the 2026 “AZTech” notice is intended as a trade name notice or identifies a separate legal entity.
+4. Keep the scan as a restricted source artifact pending rights review; the current normalized text edition and any future facsimile should have separate provenance and rights entries.
+5. Continue to preserve the root MIT licence and do not issue a restrictive licence for the article or stewardship material until the rights and scope questions are resolved.
