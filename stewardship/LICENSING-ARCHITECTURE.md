@@ -53,3 +53,11 @@ Resolve nonprofit and educational eligibility; employee personal use versus empl
 
 ## 7. Status and authority
 This document is a proposal. It does not grant rights, impose obligations, establish a trust, or supersede an accepted project decision. Adoption and legal instruments require explicit owner action and appropriate legal review.
+
+## 8. Owner's temporal boundary decision — 2026-12-30
+
+The owner has set the intended end of the legacy MIT distribution window at **2027-12-30 inclusive**, with a clean UTC cutover at **2027-12-31 00:00:00 Z**. The intended start is the applicable repository/work creation date.
+
+This is a distribution-policy boundary, not an expiration date for MIT grants already received. Existing recipients' valid MIT permissions are not automatically terminated or narrowed by a later change in what the owner distributes. The exact creation-date anchor, covered works/versions, and treatment of continuing Git access, clones, forks, caches, mirrors, and subsequent commits must be resolved in the implementation plan. The current root MIT LICENSE and README must remain accurate and must not imply retroactive expiry. Any post-cutover licence must be prospective, separately identified, and limited to rights the owner can grant.
+
+This records the owner's policy decision; it is not an operative amendment to MIT or a legal conclusion about the grant's scope.
