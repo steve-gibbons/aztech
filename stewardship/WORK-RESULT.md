@@ -65,3 +65,18 @@ The umbrella collection is **AZTech Stewardship Framework**. The proposed no-cos
 ### Audit limitations and next gate
 
 This is not a legal opinion or a definitive determination that every file is covered by MIT. No publication contract, copyright assignment, entity records, copyright registration, external asset permissions, or historical fork/branch inventory was reviewed. The next gate is rights-holder confirmation and legal review of the existing MIT grant and 1995 publication chain before choosing any prospective restrictive licensing boundary.
+
+
+## Publication-source follow-up
+
+- Located the original three-page article scan in the current conversation files (not in the repository) and visually inspected all pages.
+- Confirmed title, byline, November/December 1995 issue, pages 8–10, and the printed biography identifying Steve Gibbons as founder and president of AZTech Software, Consultants, and Services.
+- No copyright notice or article-specific rights statement was visible on the three scanned pages. This is evidence only; it does not prove absence of a contributor agreement, assignment, or separate publication terms.
+- Researched public serial-registration and trademark-history leads associating *Digital Systems Journal* with Cardinal Business Media and its predecessor/mark applicant Professional Press. These records do not establish ownership of the individual article or a reversion of rights.
+- Added the scan findings, source links, evidentiary caveats, and revised next steps to the file-level audit.
+- Confirmed only the `main` branch exists and the repository has no pull requests. This is not a complete historical fork/clone survey.
+- No scan, facsimile, or additional personal contact information was committed. No existing AZTech content or licence was changed.
+
+### Remaining blocker
+
+The publication agreement/correspondence and the historical/current legal status of AZTech remain unverified. Further legal/licensing drafting should wait for those records or legal advice based on their absence.
