@@ -89,3 +89,33 @@ On 2026-12-30, the author stated that the publisher granted him author rights to
 This materially clarifies the identity question: “AZTech” is provisionally the author's trade name, not a separate corporate rights holder. The publication permission supports the author's authority to publish the article on his own website, but its exact wording has not been recovered. It does not, by itself, establish a transferable or sublicensable copyright interest broad enough to support an MIT or other general licence.
 
 The file-level audit was updated to record the owner's statement, distinguish it from independently inspected documentary evidence, and revise the remaining steps. No licence or existing article text was changed. The original permission document/correspondence remains the next useful evidence item; absent that, legal review is required before licensing the article more broadly.
+
+
+## Bounded work closeout — 2026-12-30
+
+**Disposition: Closed for the current evidence-gathering and framework-design scope. Legal implementation is parked.**
+
+### Completed
+- Established the AZTech Stewardship Framework as a clearly labelled proposal collection.
+- Recorded the intended distinction between no-cost individual/community access and fair institutional arrangements as a design objective, not an operative grant.
+- Recorded the existing AZTech MIT licence as a constraint; no attempt was made to withdraw or narrow existing permissions.
+- Completed the initial 19-repository licence and publication-boundary survey.
+- Completed the read-only AZTech current-tree inventory and publication-source follow-up.
+- Recorded the author's clarification that AZTech was a sole proprietorship/DBA and that the publisher granted author rights to publish the 1995 article on the author's website.
+- Preserved LORE's independent licensing direction and governance lock-in gate.
+- Kept all proposed instruments and policy materials explicitly non-operative.
+
+### Parked items — not blockers to unrelated work
+- Legal interpretation of the root MIT grant and its scope over later-added AZTech files.
+- Exact wording and breadth of the 1995 publisher permission; no broader sublicensing right is assumed.
+- Legal review of any future restrictive licence, institutional agreement, contribution terms, or copyright notice.
+- Remaining policy choices and future trust/succession design.
+- Deeper file-level and third-party rights audits for other repositories.
+
+No further repository change is justified without new evidence or an explicit decision to move into legal-instrument drafting. These items should not hold up unrelated repository or project work.
+
+### Final checks and limitations
+- The updated audit and this result record were committed to main and fetched again for verification.
+- No root licence, README licence statement, article text, or third-party asset was changed.
+- No operative licence was issued, no policy was adopted, and no rights were transferred.
+- This work is not legal advice and does not determine ownership or the legal scope of any grant.
