@@ -146,3 +146,28 @@ This supports treating “AZTech” as a historical business/trade identity used
 3. Determine the legal status of the historical AZTech business and whether the 2026 “AZTech” notice is intended as a trade name notice or identifies a separate legal entity.
 4. Keep the scan as a restricted source artifact pending rights review; the current normalized text edition and any future facsimile should have separate provenance and rights entries.
 5. Continue to preserve the root MIT licence and do not issue a restrictive licence for the article or stewardship material until the rights and scope questions are resolved.
+
+
+## 9. Owner-provided clarification (2026-12-30)
+
+The author has now stated that:
+
+- The publisher granted him author rights to publish the article on his own website.
+- AZTech Software, Consultants, and Services was operated as a sole proprietorship/DBA, not as a separate incorporated legal entity.
+
+These are owner-provided facts recorded from the author's statement; no underlying permission, agreement, correspondence, or business-registration record has been inspected.
+
+### Effect on the assessment
+
+1. The website-publication permission is meaningful evidence that the author was authorized to republish the article on his own website. It does **not**, without the permission's wording and context, establish that the author retained or reacquired every copyright right, that the permission was exclusive or transferable, or that he may now sublicense the article under MIT or a new AZTech licence.
+2. The AZTech name should be treated provisionally as the author's sole-proprietor trade name/DBA, rather than as a separate corporate rights holder. The user's statement does not independently establish the DBA's jurisdiction, registration, dates, or exact registered form.
+3. The 2026 notice `Copyright (c) 2026 AZTech` therefore appears to refer to the trade name used by the author, not a separate incorporated entity. For future notices, identify the actual natural-person rights holder or use an accurately qualified trade-name form after confirming the applicable jurisdictional details. Do not silently rewrite the existing notice as part of this audit.
+4. The article's rights chain is narrowed but not fully resolved. The key remaining question is the scope and conditions of the publisher's author-publication permission and whether any separate agreement assigned or licensed additional rights.
+
+### Revised next steps
+
+1. Search for the publisher's permission in email, correspondence, archived website files, backups, or other personal records. A copy, date, sender, and exact wording would materially improve the assessment.
+2. If the permission cannot be located, record the author's recollection as the available evidence and obtain legal advice before treating the article as eligible for a new licence or broader redistribution.
+3. Confirm the historical DBA jurisdiction and exact trade-name styling if the owner wants the copyright notice or future licence notices to name AZTech.
+4. Continue to preserve the existing root MIT licence and README representation pending legal review. Do not infer that the publisher's limited website-publication permission authorized a later MIT grant of the article.
+5. Keep the article, the author's later retrospective, the normalized transcription, and the scan as distinct rights/provenance entries.
