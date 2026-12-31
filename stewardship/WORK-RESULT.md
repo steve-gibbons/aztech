@@ -40,3 +40,12 @@ The umbrella collection is **AZTech Stewardship Framework**. The proposed no-cos
 3. Draft actual individual/community and institutional instruments after policy decisions and rights inventory.
 4. Draft contribution terms and the future stewardship/succession charter.
 5. Obtain legal review before adoption or use.
+
+## Inventory follow-up
+
+- Added `stewardship/REPOSITORY-IP-LICENCE-INVENTORY.md`, an initial repository-level survey of the owned repositories.
+- Identified explicit root licence evidence for AZTech (MIT), ASTRA (CC BY 4.0), Clankerese (Apache-2.0), and both AI Perspectives repositories (Apache-2.0).
+- Recorded the LORE-specific Provisional Evaluation → Apache-2.0 + CC BY 4.0 path and its governance lock-in gate as a strict exception.
+- Recorded private/confidential and publication-boundary constraints for Road Rocket, Traveller corpus, STRATA, Kitsune, and other projects.
+- Identified missing root licence files and the need for file-level review rather than treating absence as proof of no licence.
+- No repository licence or project content was changed.
