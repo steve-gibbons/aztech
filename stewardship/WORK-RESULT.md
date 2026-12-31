@@ -49,3 +49,19 @@ The umbrella collection is **AZTech Stewardship Framework**. The proposed no-cos
 - Recorded private/confidential and publication-boundary constraints for Road Rocket, Traveller corpus, STRATA, Kitsune, and other projects.
 - Identified missing root licence files and the need for file-level review rather than treating absence as proof of no licence.
 - No repository licence or project content was changed.
+
+
+## AZTech file-level audit follow-up
+
+- Added [AZTECH-FILE-LEVEL-IP-AUDIT.md](AZTECH-FILE-LEVEL-IP-AUDIT.md), a read-only file-level inventory of the current `main` tree.
+- Reconfirmed the public repository, `main` default branch, root MIT licence, and README's explicit repository-level MIT statement.
+- Inspected the initialization commit and the subsequent standalone MIT-licence commit. The README's MIT statement predates the LICENSE file; the later article and stewardship files were added after it. This makes a simplistic “only original files are MIT” assumption unsafe.
+- Enumerated all 17 tracked files: 9 root files, 1 publication file, and 7 stewardship files. No binary assets or dependency manifests were present in the current tree.
+- Flagged the `Copyright (c) 2026 AZTech` notice as an ownership/authority question, not proof that AZTech is a separate legal rights holder or owns every work.
+- Flagged the 1995 article's publication contract, original copyright notice, and rights chain as unresolved. Publisher closure alone does not establish reversion.
+- Confirmed that the stewardship materials remain proposals and do not themselves grant or transfer rights; their inclusion in the MIT-labelled repository still creates a scope question.
+- No root licence, README licence statement, article, or other existing project file was changed during the audit.
+
+### Audit limitations and next gate
+
+This is not a legal opinion or a definitive determination that every file is covered by MIT. No publication contract, copyright assignment, entity records, copyright registration, external asset permissions, or historical fork/branch inventory was reviewed. The next gate is rights-holder confirmation and legal review of the existing MIT grant and 1995 publication chain before choosing any prospective restrictive licensing boundary.
