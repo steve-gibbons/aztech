@@ -8,6 +8,7 @@ This directory holds the proposed common stewardship and licensing architecture 
 - [Interim Intellectual Property Stewardship and Licensing Policy](INTERIM-INTELLECTUAL-PROPERTY-POLICY.md)
 - [Licensing Architecture and Open Decisions](LICENSING-ARCHITECTURE.md)
 - [LORE project-specific exception](LORE-ALIGNMENT.md)
+- [Repository IP and licence inventory](REPOSITORY-IP-LICENCE-INVENTORY.md) — initial repository-level survey, limitations, and follow-up priorities.
 
 ## Proposed instrument names
 - **AZTech Individual & Community Use Licence (AICUL)** — proposed no-cost licence for eligible individual and community use.
