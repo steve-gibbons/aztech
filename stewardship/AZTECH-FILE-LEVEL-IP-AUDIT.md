@@ -16,7 +16,7 @@ The safest operational assumption is therefore that the repository has been pres
 ## 2. Repository baseline and evidence
 
 - GitHub repository metadata: public; default branch `main`; not archived.
-- Recursive tree query was not truncated. It lists 12 tracked files and no binary assets.
+- Recursive tree query was not truncated. It lists 17 tracked files and no binary assets.
 - No `AGENTS.md` is present in the audited tree.
 - Root `README.md` states: “MIT. See [LICENSE](LICENSE).”
 - Root `LICENSE` is the standard MIT text with the notice `Copyright (c) 2026 AZTech`.
