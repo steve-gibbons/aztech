@@ -5,6 +5,16 @@
 
 > Archival note: this text edition omits the historical city/location and direct contact details printed in the original author biography. The article's substantive content is represented below; typographic and OCR artifacts have been normalized.
 
+## A note from the author
+
+I offer this article with a certain amount of humility. It represents what I considered particularly important about information security and organizational integrity as a much younger practitioner.
+
+Looking back, I can recognize both the conviction with which I approached the subject and the limitations of my perspective at the time. Some of the concerns discussed here have remained central to my work; others have evolved considerably.
+
+The publisher ceased operations after this first article, so the planned series did not continue. This is therefore a small surviving snapshot of that period of my professional life.
+
+I preserve it not as a definitive statement, but as a record of where some of my thinking began.
+
 ## What Is a SIP?
 
 A site integrity policy (SIP) is a living document that presents an organization's principles, guidelines, generic rules, and philosophies about integrity. Integrity may include physical security, data integrity, business ethics, personal integrity, press relations, and many other topics.
