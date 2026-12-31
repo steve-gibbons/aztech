@@ -80,3 +80,12 @@ This is not a legal opinion or a definitive determination that every file is cov
 ### Remaining blocker
 
 The publication agreement/correspondence and the historical/current legal status of AZTech remain unverified. Further legal/licensing drafting should wait for those records or legal advice based on their absence.
+
+
+## Owner-provided rights and business-form clarification
+
+On 2026-12-30, the author stated that the publisher granted him author rights to publish the 1995 article on his own website, and that AZTech Software, Consultants, and Services operated as a sole proprietorship/DBA rather than a separate incorporated entity.
+
+This materially clarifies the identity question: “AZTech” is provisionally the author's trade name, not a separate corporate rights holder. The publication permission supports the author's authority to publish the article on his own website, but its exact wording has not been recovered. It does not, by itself, establish a transferable or sublicensable copyright interest broad enough to support an MIT or other general licence.
+
+The file-level audit was updated to record the owner's statement, distinguish it from independently inspected documentary evidence, and revise the remaining steps. No licence or existing article text was changed. The original permission document/correspondence remains the next useful evidence item; absent that, legal review is required before licensing the article more broadly.
