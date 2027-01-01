@@ -75,3 +75,16 @@ Review the rendered portfolio on mobile and desktop when the GitHub Pages deploy
 - RACP has no implied license and still has validation, independent-reader, versioning, and publication work open. RAAD remains a first draft awaiting practical unfamiliar-agent trials. STRATA remains a working experimental draft with all four publication tests incomplete.
 - Checks: source replacements matched; subsequent repository re-fetch and structural checks are recorded below.
 - Limitations: no live Pages rendering, browser accessibility audit, legal review, full corpus audit, independent reviewer execution, or technical test campaign was performed in this pass.
+
+
+### Post-commit source verification
+
+Re-fetched all five changed files from `main` after the writes. Confirmed the four maturity labels and four “Coming soon” labels are present; all four private project cards remain static articles with no anchors or buttons; the new readiness plan is present; the maturity-label CSS rule is present; and `index.html` has matching opening/closing counts for 7 sections and 10 articles. This is a source-level check only. No HTML validator or live browser rendering was run.
+
+### Commit evidence
+
+- `index.html`: `a6c3f0714340eff56fa2d9f60d331e634301f303cf770460338aed605b5b04ff`
+- `styles.css`: `945a3d2c01369140a7d726623047059a544263382b491360afe111c8e4d697e2`
+- `PUBLICATION-READINESS-PLAN.md`: `f37fded00422908e9ad2b61612fc8bed0561ade2453c209eabde55a521f023e9`
+- `WORK-BRIEF-PORTFOLIO.md`: `9ac9ca9babda7be7385298c3b88f80b83af8a8babe7be7b099f8b0df7dae7983`
+- `WORK-RESULT-PORTFOLIO.md`: this follow-up record.
