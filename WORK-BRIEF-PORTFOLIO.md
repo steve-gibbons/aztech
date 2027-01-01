@@ -34,3 +34,9 @@ Maintain AZTech as a public professional portfolio and project directory that in
 
 ## Prospective Work Participation Declaration
 I will implement the bounded portfolio changes described above. This declaration records intended participation only; it does not create authority beyond the repository owner's request or imply acceptance of the result.
+
+## Publication-readiness initiative (2026-12-31)
+- Maintain a coordinated readiness plan for canonical LORE, RACP, RAAD, and STRATA without changing repository visibility or exposing private repository URLs.
+- Show each project's evidenced maturity separately from the common “Coming soon” publication-availability label.
+- Keep publication, licensing, acceptance, and promotion authority with the project owner and each repository's governing rules.
+- Track a project-specific public-edition scope, prerequisites, unresolved decisions, and evidence needed before release.
