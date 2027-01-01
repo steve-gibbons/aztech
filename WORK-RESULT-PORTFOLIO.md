@@ -63,3 +63,15 @@ Review the rendered portfolio on mobile and desktop when the GitHub Pages deploy
 - Attempts to open the live Pages home page and résumé page were unsuccessful; the external Pages host was inaccessible through the available web and GitHub retrieval interfaces. Therefore deployment status and live rendering remain unverified.
 - No interactive browser/device session, HTML validator, automated accessibility scanner, keyboard-only test, or screen-reader test was available in this pass. Source inspection is not a substitute for WCAG conformance testing.
 - The source includes semantic landmarks, a skip link, responsive layout rules, focus-visible outlines, and reduced-motion handling; these are source observations, not proof of full accessibility.
+
+
+## Coordinated publication-readiness initiative (2026-12-31)
+
+- Performed a fresh Home Check of AZTech and consulted the governing instructions and current project records for canonical LORE, RACP, RAAD, and STRATA.
+- Added project-specific maturity labels to the four non-interactive private-project previews. “Coming soon” remains the publication-availability label; maturity is separately stated as Experimental / provisional (LORE), Design draft (RACP), Early methodology draft (RAAD), and Working specification draft (STRATA).
+- Added `PUBLICATION-READINESS-PLAN.md` with current evidence, recommended public-package scope, prerequisites, authority boundaries, cross-project sequencing, and limitations.
+- No project repository visibility, licensing, source corpus, normative status, or release state was changed.
+- LORE's AGENTS.md expressly prohibits agent push/merge/publish actions; no LORE files were modified. LORE publication remains owner-controlled and gated by `GOVERNANCE-LOCKIN.action.md`.
+- RACP has no implied license and still has validation, independent-reader, versioning, and publication work open. RAAD remains a first draft awaiting practical unfamiliar-agent trials. STRATA remains a working experimental draft with all four publication tests incomplete.
+- Checks: source replacements matched; subsequent repository re-fetch and structural checks are recorded below.
+- Limitations: no live Pages rendering, browser accessibility audit, legal review, full corpus audit, independent reviewer execution, or technical test campaign was performed in this pass.
