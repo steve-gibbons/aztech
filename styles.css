@@ -108,3 +108,6 @@ h2 { margin-bottom: 1.2rem; font-size: clamp(2rem, 4.3vw, 3.5rem); font-weight: 
 .coming-soon h3 { color: #b2bdc5; }
 .project-subtitle { display: block; margin-top: .2rem; color: #8796a0; font-size: .78rem; font-weight: 500; letter-spacing: 0; }
 .coming-soon-label { display: inline-block; margin-top: auto; padding-top: .9rem; color: #aab7c0; font-size: .72rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+
+/* Distinguish project maturity from public-release availability. */
+.maturity-label { margin: -.35rem 0 .8rem; color: #d0d9df; font-size: .72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
